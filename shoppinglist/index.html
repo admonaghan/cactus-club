@@ -79,7 +79,10 @@
                     // Same "current menu" logic as the main page: classics + this season's drinks
                     const month = new Date().getMonth();
                     const season = (month >= 2 && month <= 8) ? 'summer' : 'winter';
-                    const menu = drinks.filter(d => d.season === 'classic' || d.season === season);
+                    // Christmas menu drinks are included while that page is live (through Jan 3, 2027)
+                    const christmas = new Date() < new Date(2027, 0, 4);
+                    const menu = drinks.filter(d => d.season === 'classic' || d.season === season
+                        || (christmas && d.season === 'christmas'));
 
                     const choices = document.getElementById('drink_choices');
                     menu.forEach(drink => {

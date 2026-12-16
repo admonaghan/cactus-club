@@ -142,5 +142,23 @@
         "description": "Shrouded in as much folklore and mystery as Mexico itself, the Margarita embodies the brightness, warmth, and resilience of Central America. A strong tequila bases is married to fresh lime juice, citrus flavors, and a mild sweetness to balance a dash of salt. The hotter it gets outside, the better it tastes.",
         "season": "classic",
         "location": ["TX"]
+    },
+    {
+        "id": "drink-18",
+        "name": "Gingerbread Cookie Flip",
+        "ingredients": "Bourbon, Gingerbread Spiced Syrup, Egg",
+        "glass": "Stem Glass",
+        "description": "Bourbon shaken hard with our house gingerbread spiced syrup and a whole egg until rich and velvety. All the warmth of a fresh-baked gingerbread cookie, no oven required.<br><br>Leave one out for Santa.",
+        "season": "christmas",
+        "location": ["TX"]
+    },
+    {
+        "id": "drink-19",
+        "name": "Fizz the Season",
+        "ingredients": "Gin, Lemon Juice, Simple Syrup, Champagne",
+        "glass": "Stem Glass",
+        "description": "The French 75 is a classic in our book, so for the holidays we're turning it into a bar. Gin, bright lemon and a touch of sweetness, topped with plenty of bubbles. Mix it your way and toast the season.",
+        "season": "christmas",
+        "location": ["TX"]
     }
 ]
